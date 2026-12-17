@@ -1,0 +1,39 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Large or regenerable data
+data/attack/enterprise-attack.json
+*.pcap
+*.pcapng
+!tests/fixtures/**/*.pcap
+*.sqlite
+*.db
+
+# Agent run artifacts
+traces/
+*.jsonl
+!tests/transcripts/**/*.jsonl
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
