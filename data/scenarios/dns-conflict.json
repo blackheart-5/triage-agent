@@ -1,0 +1,9 @@
+{
+  "name": "DNS conflict positive",
+  "label": "dns_conflict",
+  "expected_detectors": ["dns_conflict"],
+  "dns": [
+    {"ts": "30", "uid": "dns-a", "id.orig_h": "192.0.2.30", "query": "bank.example", "qtype_name": "A", "answers": "198.51.100.30"},
+    {"ts": "31", "uid": "dns-b", "id.orig_h": "192.0.2.30", "query": "bank.example", "qtype_name": "A", "answers": "203.0.113.30"}
+  ]
+}

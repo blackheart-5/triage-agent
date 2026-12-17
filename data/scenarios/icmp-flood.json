@@ -1,0 +1,9 @@
+{
+  "name": "ICMP flood positive",
+  "label": "icmp_flood",
+  "expected_detectors": ["icmp_flood"],
+  "connections": [
+    {"ts": "20.0", "uid": "icmp-{{i}}", "id.orig_h": "192.0.2.20", "id.orig_p": "0", "id.resp_h": "198.51.100.20", "id.resp_p": "0", "proto": "icmp", "service": "-", "history": "-", "orig_pkts": "1", "resp_pkts": "0"}
+  ],
+  "repeat": 101
+}

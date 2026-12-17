@@ -1,0 +1,9 @@
+{
+  "name": "SYN flood positive",
+  "label": "syn_flood",
+  "expected_detectors": ["syn_flood"],
+  "connections": [
+    {"ts": "10.0", "uid": "syn-{{i}}", "id.orig_h": "192.0.2.10", "id.orig_p": "40000", "id.resp_h": "198.51.100.10", "id.resp_p": "80", "proto": "tcp", "service": "-", "history": "S", "orig_pkts": "1", "resp_pkts": "0"}
+  ],
+  "repeat": 101
+}

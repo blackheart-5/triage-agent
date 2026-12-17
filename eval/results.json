@@ -1,0 +1,68 @@
+{
+  "scenario_count": 5,
+  "exact_match_count": 5,
+  "exact_match_rate": 1.0,
+  "tp": 4,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "scenarios": [
+    {
+      "scenario": "Benign negative",
+      "file": "benign.json",
+      "label": "benign",
+      "expected": [],
+      "detected": [],
+      "exact_match": true
+    },
+    {
+      "scenario": "Crypto risk positive",
+      "file": "crypto-risk.json",
+      "label": "crypto_risk",
+      "expected": [
+        "crypto_risk"
+      ],
+      "detected": [
+        "crypto_risk"
+      ],
+      "exact_match": true
+    },
+    {
+      "scenario": "DNS conflict positive",
+      "file": "dns-conflict.json",
+      "label": "dns_conflict",
+      "expected": [
+        "dns_conflict"
+      ],
+      "detected": [
+        "dns_conflict"
+      ],
+      "exact_match": true
+    },
+    {
+      "scenario": "ICMP flood positive",
+      "file": "icmp-flood.json",
+      "label": "icmp_flood",
+      "expected": [
+        "icmp_flood"
+      ],
+      "detected": [
+        "icmp_flood"
+      ],
+      "exact_match": true
+    },
+    {
+      "scenario": "SYN flood positive",
+      "file": "syn-flood.json",
+      "label": "syn_flood",
+      "expected": [
+        "syn_flood"
+      ],
+      "detected": [
+        "syn_flood"
+      ],
+      "exact_match": true
+    }
+  ]
+}

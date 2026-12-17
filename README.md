@@ -41,3 +41,4 @@ JSON, and SARIF reports. This is a smoke measurement, not a security benchmark.
 
 - Design decisions: [docs/decisions.md](docs/decisions.md)
 - Known limitations: [docs/limitations.md](docs/limitations.md)
+- Evaluation: [eval/RESULTS.md](eval/RESULTS.md)

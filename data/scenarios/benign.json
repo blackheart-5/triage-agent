@@ -1,0 +1,15 @@
+{
+  "name": "Benign negative",
+  "label": "benign",
+  "expected_detectors": [],
+  "connections": [
+    {"ts": "40.0", "uid": "benign-http", "id.orig_h": "192.0.2.40", "id.orig_p": "50000", "id.resp_h": "198.51.100.40", "id.resp_p": "443", "proto": "tcp", "service": "ssl", "history": "ShADad", "orig_pkts": "20", "resp_pkts": "18"},
+    {"ts": "41.0", "uid": "benign-dns", "id.orig_h": "192.0.2.40", "id.orig_p": "53000", "id.resp_h": "192.0.2.53", "id.resp_p": "53", "proto": "udp", "service": "dns", "history": "Dd", "orig_pkts": "1", "resp_pkts": "1"}
+  ],
+  "dns": [
+    {"ts": "41.0", "uid": "benign-dns", "id.orig_h": "192.0.2.40", "query": "example.org", "qtype_name": "A", "answers": "203.0.113.40"}
+  ],
+  "crypto_assets": [
+    {"name": "RSA-2048", "source": "modern.pem", "risk_score": 60, "quantum_vulnerable": true, "nist_replacement": "ML-KEM"}
+  ]
+}

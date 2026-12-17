@@ -1,0 +1,8 @@
+{
+  "name": "Crypto risk positive",
+  "label": "crypto_risk",
+  "expected_detectors": ["crypto_risk"],
+  "crypto_assets": [
+    {"name": "RSA-1024", "source": "rsa1024.pem", "risk_score": 80, "quantum_vulnerable": true, "nist_replacement": "ML-KEM"}
+  ]
+}
